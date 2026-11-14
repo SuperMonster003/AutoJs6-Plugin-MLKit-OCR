@@ -24,7 +24,7 @@
   "h5_for_more_release_history": "Pour plus d historique des versions",
   "h3_build": "Compilation",
   "text_release_build": "Compilation Release",
-  "p_build_params": "Les parametres de compilation viennent de `version.properties`; le SDK minimum actuel est 24 et le SDK cible est 36",
+  "p_build_params": "Les parametres de compilation viennent de `version.properties`; le SDK minimum actuel est 24 et le SDK cible est 37",
   "h3_resource_layout": "Structure Des Ressources",
   "p_resource_layout": "`strings.xml` contient les descriptions localisees du plugin; `plugin_instruction.md` contient les instructions d utilisation affichees par l hote. Les fichiers README et CHANGELOG sont generes depuis les sources JSON par `.python/generate_markdown.py`",
   "h3_links": "Liens",

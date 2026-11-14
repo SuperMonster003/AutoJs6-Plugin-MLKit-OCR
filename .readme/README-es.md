@@ -127,7 +127,7 @@ Compilacion Release:
 .\gradlew.bat :app:assembleRelease
 ```
 
-Los parametros de compilacion vienen de `version.properties`; el SDK minimo actual es 24 y el SDK objetivo es 36.
+Los parametros de compilacion vienen de `version.properties`; el SDK minimo actual es 24 y el SDK objetivo es 37.
 
 ******
 

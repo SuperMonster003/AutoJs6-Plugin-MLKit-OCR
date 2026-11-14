@@ -127,7 +127,7 @@ plugin id: mlkit-ocr-chinese
 .\gradlew.bat :app:assembleRelease
 ```
 
-تأتي معلمات البناء من `version.properties`; الحد الأدنى الحالي من SDK هو 24 و SDK الهدف هو 36.
+تأتي معلمات البناء من `version.properties`; الحد الأدنى الحالي من SDK هو 24 و SDK الهدف هو 37.
 
 ******
 

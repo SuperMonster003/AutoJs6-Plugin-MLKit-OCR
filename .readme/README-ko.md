@@ -127,7 +127,7 @@ Release 빌드:
 .\gradlew.bat :app:assembleRelease
 ```
 
-빌드 매개변수는 `version.properties` 에서 가져옵니다. 현재 최소 SDK 는 24 이고 대상 SDK 는 36 입니다.
+빌드 매개변수는 `version.properties` 에서 가져옵니다. 현재 최소 SDK 는 24 이고 대상 SDK 는 37 입니다.
 
 ******
 
