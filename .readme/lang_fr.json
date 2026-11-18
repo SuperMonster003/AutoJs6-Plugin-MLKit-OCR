@@ -29,5 +29,24 @@
   "p_resource_layout": "`strings.xml` contient les descriptions localisees du plugin; `plugin_instruction.md` contient les instructions d utilisation affichees par l hote. Les fichiers README et CHANGELOG sont generes depuis les sources JSON par `.python/generate_markdown.py`",
   "h3_links": "Liens",
   "text_link_autojs6_docs": "Documentation AutoJs6",
-  "text_link_mlkit_text_recognition": "Documentation de reconnaissance de texte Google ML Kit"
+  "text_link_mlkit_text_recognition": "Documentation de reconnaissance de texte Google ML Kit",
+  "instruction_p_what": "ML Kit OCR (Chinese) utilise Google ML Kit pour reconnaître le texte chinois et le texte en alphabet latin, comme l'anglais, à l'écran ou dans des images pour les scripts AutoJs6, entièrement hors ligne sur l'appareil. Il peut renvoyer le texte seul, ou aussi la confiance et la position de chaque ligne de texte.",
+  "instruction_h3_start": "Prise en main",
+  "instruction_start_steps": [
+    "Vérifiez que ce plugin est activé dans le centre des plugins d'AutoJs6.",
+    "Appelez `ocr.mlkit()` dans un script pour reconnaître l'écran actuel, ou `ocr.mlkit(\"chemin/vers/image\")` pour reconnaître un fichier image; voir les exemples ci-dessous."
+  ],
+  "instruction_h3_script": "Utilisation dans les scripts",
+  "instruction_p_script_screen": "Reconnaître le texte de l'écran actuel et renvoyer un tableau de chaînes (la première exécution demande l'autorisation de capture d'écran):",
+  "instruction_p_script_file": "Reconnaître le texte d'un fichier image:",
+  "instruction_p_script_detect": "Utilisez `detect` lorsque la confiance et la position sont aussi nécessaires; chaque résultat contient le texte, sa confiance et son rectangle englobant:",
+  "instruction_script_notes": [
+    "Lorsque `ocr()` est appelé directement, AutoJs6 choisit un plugin OCR activé dans l'ordre ML Kit, Paddle, Rapid, si bien que ce plugin est utilisé en premier; appelez `ocr.mlkit()` pour toujours utiliser ce plugin."
+  ],
+  "instruction_h3_requirements": "Prérequis",
+  "instruction_requirements": [
+    "Android 7.0 ou version ultérieure et AutoJs6 6.8.0 ou version ultérieure.",
+    "La reconnaissance de l'écran nécessite d'autoriser AutoJs6 à capturer l'écran."
+  ],
+  "instruction_p_more": "Pour d'autres usages, comme les zones de reconnaissance et le filtrage des résultats, consultez le chapitre [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) de la documentation AutoJs6."
 }

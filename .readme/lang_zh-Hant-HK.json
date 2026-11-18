@@ -29,5 +29,24 @@
   "p_resource_layout": "`strings.xml` 提供插件描述本地化; `plugin_instruction.md` 提供宿主側展示的插件使用說明. README 與 CHANGELOG 由 `.python/generate_markdown.py` 根據 JSON 源文件生成",
   "h3_links": "相關連結",
   "text_link_autojs6_docs": "AutoJs6 文件",
-  "text_link_mlkit_text_recognition": "Google ML Kit 文本識別文件"
+  "text_link_mlkit_text_recognition": "Google ML Kit 文本識別文件",
+  "instruction_p_what": "ML Kit OCR (Chinese) 基於 Google ML Kit 為 AutoJs6 腳本識別螢幕或圖片中的中文與英文等拉丁字母文字, 識別在本機離線完成. 可以僅取得文字, 也可以同時取得每行文字的置信度與位置.",
+  "instruction_h3_start": "開始使用",
+  "instruction_start_steps": [
+    "確認 AutoJs6 插件中心裏本插件已啟用.",
+    "在腳本中調用 `ocr.mlkit()` 識別目前螢幕, 或調用 `ocr.mlkit(\"圖片路徑\")` 識別圖片檔案, 範例見下文."
+  ],
+  "instruction_h3_script": "在腳本中使用",
+  "instruction_p_script_screen": "識別目前螢幕上的文字, 傳回文字陣列 (首次運行時會請求截圖權限):",
+  "instruction_p_script_file": "識別圖片檔案中的文字:",
+  "instruction_p_script_detect": "需要置信度與位置時改用 `detect`, 每項結果包含文字, 置信度與矩形範圍:",
+  "instruction_script_notes": [
+    "直接調用 `ocr()` 時, AutoJs6 按 ML Kit, Paddle, Rapid 的順序選用已啟用的 OCR 插件, 因此會優先使用本插件; 調用 `ocr.mlkit()` 可以固定使用本插件."
+  ],
+  "instruction_h3_requirements": "運行要求",
+  "instruction_requirements": [
+    "Android 7.0 或更高版本, AutoJs6 6.8.0 或更高版本.",
+    "識別螢幕時需要允許 AutoJs6 截圖."
+  ],
+  "instruction_p_more": "更多用法 (識別區域, 結果篩選等) 見 AutoJs6 文檔的 [光學字符識別 (OCR)](https://docs.autojs6.com/#/ocr) 章節."
 }

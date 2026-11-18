@@ -29,5 +29,24 @@
   "p_resource_layout": "`strings.xml` contains localized plugin descriptions; `plugin_instruction.md` contains usage instructions displayed by the host. README and CHANGELOG files are generated from JSON sources by `.python/generate_markdown.py`",
   "h3_links": "Links",
   "text_link_autojs6_docs": "AutoJs6 documentation",
-  "text_link_mlkit_text_recognition": "Google ML Kit text recognition documentation"
+  "text_link_mlkit_text_recognition": "Google ML Kit text recognition documentation",
+  "instruction_p_what": "ML Kit OCR (Chinese) uses Google ML Kit to recognize Chinese and Latin-script text such as English on the screen or in images for AutoJs6 scripts, entirely offline on the device. It can return the text only, or also the confidence and position of each line of text.",
+  "instruction_h3_start": "Getting started",
+  "instruction_start_steps": [
+    "Make sure this plugin is enabled in the AutoJs6 Plugin Center.",
+    "Call `ocr.mlkit()` in a script to recognize the current screen, or `ocr.mlkit(\"path/to/image\")` to recognize an image file; see the examples below."
+  ],
+  "instruction_h3_script": "Using it in scripts",
+  "instruction_p_script_screen": "Recognize the text on the current screen and return an array of strings (the first run requests the screen capture permission):",
+  "instruction_p_script_file": "Recognize the text in an image file:",
+  "instruction_p_script_detect": "Use `detect` when the confidence and position are also needed; each result contains the text, its confidence and its bounding rectangle:",
+  "instruction_script_notes": [
+    "When `ocr()` is called directly, AutoJs6 picks an enabled OCR plugin in the order ML Kit, Paddle, Rapid, so this plugin is used first; call `ocr.mlkit()` to always use this plugin."
+  ],
+  "instruction_h3_requirements": "Requirements",
+  "instruction_requirements": [
+    "Android 7.0 or later and AutoJs6 6.8.0 or later.",
+    "Recognizing the screen requires allowing AutoJs6 to capture the screen."
+  ],
+  "instruction_p_more": "See the [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) chapter of the AutoJs6 documentation for more usage, such as recognition regions and filtering results."
 }
