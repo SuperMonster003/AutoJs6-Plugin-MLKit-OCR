@@ -152,7 +152,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - Google ML Kit テキスト認識ドキュメント: https://developers.google.com/ml-kit/vision/text-recognition/v2/android
 
 

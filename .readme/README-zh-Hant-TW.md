@@ -152,7 +152,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文件: https://docs.autojs6.com
+- AutoJs6 文件: https://supermonster003.github.io/AutoJs6-Documentation
 - Google ML Kit 文字辨識文件: https://developers.google.com/ml-kit/vision/text-recognition/v2/android
 
 
